@@ -14,4 +14,8 @@
         <time-to-teleport value="-1"/>
     </processing>
 
+    <gui_only>
+        <delay value="150"/>
+    </gui_only>
+    
 </configuration>
