@@ -2,7 +2,8 @@
 
     <input>
         <net-file value="network.net.xml"/>
-        <route-files value="routes.rou.xml"/>
+        <route-files value="vehicles.rou.xml"/>
+        
     </input>
 
     <time>
@@ -14,4 +15,8 @@
         <time-to-teleport value="-1"/>
     </processing>
 
+    <gui_only>
+        <delay value="150"/>
+    </gui_only>
+    
 </configuration>
